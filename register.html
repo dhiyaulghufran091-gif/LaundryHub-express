@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar | LaundryHub Express</title>
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-brand">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-icon">L</span>
+        LaundryHub <span>Express</span>
+      </a>
+
+      <div class="brand-content">
+        <div class="brand-illustration">✨</div>
+        <h1>Mulai Hidup<br>Lebih Praktis.</h1>
+        <p>Bergabung bersama LaundryHub Express dan nikmati kemudahan layanan laundry.</p>
+      </div>
+
+      <div class="brand-footer">© 2026 LaundryHub Express</div>
+    </div>
+
+    <div class="auth-form-section">
+      <div class="auth-form-wrapper">
+        <a href="index.html" class="back-link">← Kembali ke Beranda</a>
+
+        <div class="form-heading">
+          <span class="eyebrow">BUAT AKUN BARU</span>
+          <h2>Daftar Sekarang</h2>
+          <p>Lengkapi data berikut untuk membuat akun pelanggan.</p>
+        </div>
+
+        <form id="registerForm">
+          <div class="form-group">
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" placeholder="Masukkan nama lengkap" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Alamat Email</label>
+            <input type="email" id="email" placeholder="nama@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Nomor Telepon</label>
+            <input type="tel" id="phone" placeholder="08xxxxxxxxxx" required>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Minimal 8 karakter" minlength="8" required>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPassword">Konfirmasi Password</label>
+            <input type="password" id="confirmPassword" placeholder="Ulangi password" minlength="8" required>
+          </div>
+
+          <button type="submit" class="auth-button" id="registerButton">
+            Buat Akun
+          </button>
+
+          <p id="authMessage" class="auth-message" aria-live="polite"></p>
+        </form>
+
+        <div class="auth-switch">
+          Sudah punya akun?
+          <a href="login.html">Masuk sekarang</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

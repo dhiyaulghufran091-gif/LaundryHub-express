@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Pelanggan | LaundryHub Express</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        LaundryHub <span>Express</span>
+    </a>
+
+    <button id="logoutButton">Keluar</button>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <div>
+            <p>AREA PELANGGAN</p>
+            <h1>Halo, <span id="customerName">Pelanggan</span>!</h1>
+            <p>Selamat datang di LaundryHub Express.</p>
+        </div>
+    </section>
+
+    <section class="order-section">
+        <div class="section-heading">
+            <h2>Buat Pesanan Laundry</h2>
+            <p>Pilih layanan dan masukkan berat pakaian kamu.</p>
+        </div>
+
+        <form id="orderForm">
+            <div class="form-group">
+                <label for="service">Pilih Layanan</label>
+                <select id="service" required>
+                    <option value="">Memuat layanan...</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="weight">Berat Pakaian (kg)</label>
+                <input
+                    type="number"
+                    id="weight"
+                    min="0.1"
+                    step="0.1"
+                    placeholder="Contoh: 3"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="notes">Catatan (opsional)</label>
+                <textarea
+                    id="notes"
+                    placeholder="Contoh: Pisahkan pakaian putih."
+                ></textarea>
+            </div>
+
+            <div class="price-preview">
+                <span>Estimasi Total</span>
+                <strong id="totalPrice">Rp0</strong>
+            </div>
+
+            <button type="submit" id="orderButton">
+                Buat Pesanan
+            </button>
+
+            <p id="orderMessage" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <section class="history-section">
+        <div class="section-heading">
+            <h2>Riwayat Pesanan</h2>
+            <p>Pantau proses laundry kamu di sini.</p>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tanggal</th>
+                        <th>Layanan</th>
+                        <th>Berat</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                        <th>Pembayaran</th>
+                    </tr>
+                </thead>
+
+                <tbody id="historyTable">
+                    <tr>
+                        <td colspan="6">Memuat riwayat pesanan...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<script type="module" src="js/dashboard.js"></script>
+
+</body>
+</html>

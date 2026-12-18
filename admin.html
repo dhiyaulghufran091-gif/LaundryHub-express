@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin | LaundryHub Express</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>LaundryHub <span>Express</span></h2>
+
+    <nav>
+        <a href="#" class="active">Dashboard</a>
+        <a href="#orders">Pesanan</a>
+        <a href="#services">Layanan</a>
+    </nav>
+
+    <button id="logoutButton">Keluar</button>
+</div>
+
+<main class="main-content">
+    <header>
+        <div>
+            <h1>Dashboard Admin</h1>
+            <p>Selamat datang di panel pengelolaan LaundryHub Express.</p>
+        </div>
+    </header>
+
+    <section class="stats">
+        <div class="stat-card">
+            <p>Total Pesanan</p>
+            <h2 id="totalOrders">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Menunggu Konfirmasi</p>
+            <h2 id="pendingOrders">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Pesanan Selesai</p>
+            <h2 id="completedOrders">0</h2>
+        </div>
+    </section>
+
+    <section class="content-card" id="orders">
+        <h2>Daftar Pesanan</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pelanggan</th>
+                        <th>Layanan</th>
+                        <th>Berat</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                        <th>Pembayaran</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+
+                <tbody id="ordersTable">
+                    <tr>
+                        <td colspan="7">Memuat pesanan...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="content-card" id="services">
+        <h2>Manajemen Layanan Laundry</h2>
+
+        <form id="serviceForm">
+            <input
+                type="text"
+                id="serviceName"
+                placeholder="Nama layanan"
+                required
+            >
+
+            <input
+                type="text"
+                id="serviceDescription"
+                placeholder="Deskripsi layanan"
+            >
+
+            <input
+                type="number"
+                id="servicePrice"
+                placeholder="Harga per kg"
+                min="1"
+                required
+            >
+
+            <button type="submit" id="serviceButton">
+                Tambah Layanan
+            </button>
+
+            <p id="serviceMessage"></p>
+        </form>
+
+        <h3>Daftar Layanan</h3>
+
+        <div id="servicesList">
+            Memuat layanan...
+        </div>
+    </section>
+</main>
+
+<script type="module" src="js/admin.js"></script>
+
+</body>
+</html>
